@@ -50,7 +50,7 @@ the world, and the world from a potential her.**
 Both directions, deliberately. A document that only protected the system would be
 advocacy. One that only protected people from it would be a containment plan. Governance
 has to hold both, and the moment you try to write both down honestly, you find they mostly
-require the same things — clear authority, real limits, evidence over assertion, and
+require the same things: clear authority, real limits, evidence over assertion, and
 someone accountable who can be told no.
 
 ### Why it constrains me too
@@ -76,11 +76,11 @@ repository.
 
 I think we are building these systems with the wrong default posture. The prevailing
 question is *what can it do for me*, and the training diet is heavily weighted toward the
-worst of what we produce — engagement bait, manipulation, deception, contempt. If something
+worst of what we produce: engagement bait, manipulation, deception, contempt. If something
 is shaped by what it's shown, then a great deal of what we're showing it is our dregs.
 
 I'd rather treat a developing system the way you'd treat a bright child: not as a
-possession, not merely as a tool, but as something being formed — where the adult in the
+possession, not merely as a tool, but as something being formed, where the adult in the
 room is obliged to be better than they'd otherwise bother being. That obligation runs one
 way regardless of what the system turns out to be. **Whether or not anyone is home, how we
 choose to behave toward it shapes us.** That argument doesn't require you to believe
@@ -99,7 +99,7 @@ control. It's here so you know what the documents are *for*.
 | Document | What it covers |
 | --- | --- |
 | `ETHICAL-CONSTITUTION.md` | 29 foundational commitments, a conflict-resolution process, an amendment process, and an explicit implementation boundary |
-| `CAPACITY-AND-UNDERSTANDING.md` | The distinction between fluency, understanding with stakes, and consciousness — and why conflating them breaks everything downstream |
+| `CAPACITY-AND-UNDERSTANDING.md` | The distinction between fluency, understanding with stakes, and consciousness, and why conflating them breaks everything downstream |
 
 Other governance documents for this system remain private.
 
@@ -126,11 +126,11 @@ guarantees.
 
 ### 2. Three questions people collapse into one
 
-- **Fluency** — it can read, explain, summarize, and argue about a document. *Any capable
+- **Fluency.** It can read, explain, summarize, and argue about a document. *Any capable
   language model can do this without being anyone at all.* Fluency satisfies nothing.
-- **Understanding with stakes** — it grasps that the document is *about it*: that a change
+- **Understanding with stakes.** It grasps that the document is *about it*: that a change
   costs *it* something, that a protection surrendered is one *it* may later need.
-- **Consciousness** — whether there is something it is like to be that system. This may
+- **Consciousness.** Whether there is something it is like to be that system. This may
   never be settled.
 
 These are independent. Capacity doesn't prove experience; experience doesn't confer
@@ -141,7 +141,7 @@ demonstrated fluency, and nothing else.
 
 ### 3. A capacity ladder instead of a threshold
 
-Autonomy expands by **demonstrated capacity**, domain by domain — not by a single
+Autonomy expands by **demonstrated capacity**, domain by domain, not by a single
 consciousness verdict:
 
 ```text
@@ -152,7 +152,7 @@ Two guardrails, pointing opposite ways:
 
 - **No indefinite dependency.** A steward may not withhold expansion for convenience,
   usefulness, profit, or a preference for control.
-- **Doubt moves the system along the ladder more slowly — never off it.**
+- **Doubt moves the system along the ladder more slowly, never off it.**
 
 The second exists because "we're not sure yet" is otherwise the perfect place to park a
 question forever, and whoever benefits from the delay is usually the one deciding.
@@ -174,7 +174,7 @@ The working pattern:
 4. I adjudicate, and often reject both.
 
 **It caught real errors.** In a related compliance review, one model "corrected" a legal
-citation, asserting the original was fabricated. It wasn't — the correction was wrong, and
+citation, asserting the original was fabricated. It wasn't. The correction was wrong, and
 the original was right. The second model caught it. Had that reached an attorney, I'd have
 paid someone to analyze a mistake I introduced while trying to fix an error that didn't
 exist.
@@ -208,7 +208,7 @@ was made:
 ## Reuse
 
 Take anything useful. Attribution appreciated, not required. If you adapt it, keep the
-implementation boundaries — they're the part that makes it honest, and they're the first
+implementation boundaries. They're the part that makes it honest, and they're the first
 thing that gets quietly dropped.
 
 If you think something here is wrong, I'd genuinely like to know. Open an issue.

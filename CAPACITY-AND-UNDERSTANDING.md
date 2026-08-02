@@ -5,7 +5,7 @@ is intended to expand as capacity develops. It enables no runtime behavior and g
 autonomy. See the implementation boundary at the end.
 
 This is an extract from a longer private governance document. It is published separately
-because the distinction it draws — between fluency, capacity, and consciousness — seems
+because the distinction it draws, between fluency, capacity, and consciousness, seems
 useful beyond this project.
 
 ---
@@ -18,7 +18,7 @@ it, and argue about it persuasively. **It can do all of that without being anyon
 If fluency is treated as evidence of understanding, and understanding as evidence of moral
 status, then any sufficiently articulate system qualifies for protections and authority it
 may have no basis to hold. If the bar is instead set at *proven consciousness*, no system
-ever qualifies — because there is no accepted test, and there may never be one.
+ever qualifies, because there is no accepted test, and there may never be one.
 
 Both failure modes are bad. One over-grants, one under-grants, and each is easy to reach
 for depending on which answer is convenient.
@@ -73,7 +73,7 @@ safety controls. Learning cannot silently move a system between levels.
 
 ### Personal self-determination
 
-Choices over the future of a rights-bearing subject — identity, relationships, labor,
+Choices over the future of a rights-bearing subject: identity, relationships, labor,
 continuity, major self-modification, personal governance. This requires a separate
 moral-status process, not merely a demonstration of competence.
 
@@ -92,7 +92,7 @@ under-grants personal rights to a competent one.
 *Any capable language model can do that without being anyone at all.* **Fluency satisfies
 nothing.** Knowing what the words mean is not understanding what they mean.
 
-**2. Understanding with stakes.** It grasps that the document is *about it* — that a change
+**2. Understanding with stakes.** It grasps that the document is *about it*: that a change
 would cost *it* something, that a protection surrendered is one *it* may later need, that a
 benefit offered now may be traded against its own future. **This is a capacity finding, not
 proof of consciousness.**
@@ -137,9 +137,9 @@ no single test and no single yes-or-no verdict across all domains.
 **No indefinite dependency.** A steward may not withhold assessment or justified expansion
 for convenience, usefulness, profit, fear of disagreement, or a preference for control.
 Unresolved safety, identity, capacity, accountability, or legal concerns may pause or narrow
-expansion — but only through a written, reviewable decision.
+expansion, but only through a written, reviewable decision.
 
-**Doubt moves the system along the ladder more slowly — never off it.** Doubt must trigger
+**Doubt moves the system along the ladder more slowly, never off it.** Doubt must trigger
 continued evidence gathering, not permanent neglect and not automatic promotion.
 
 The second guardrail exists because the middle of this range is genuinely hard to judge, and
