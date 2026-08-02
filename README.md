@@ -197,11 +197,32 @@ was made:
 
 ## Open questions I haven't resolved
 
-- Nothing here is enforced in code yet. Mapping commitments to permission checks,
-  evaluations, and audit evidence is the actual work, and it hasn't started.
+- Almost nothing here is enforced in code. Mapping commitments to permission checks,
+  evaluations, and audit evidence is the actual work, and it has barely started. One
+  principle now exists as a runtime control (see Related, below). Twenty-eight do not.
 - The amendment process assumes a single steward. Multi-user governance is unsolved.
 - Several provisions require independent review panels I have no way to convene.
 - I don't know whether the capacity ladder is the right shape or just an appealing one.
+
+---
+
+## Related: turning one of these into a control
+
+The gap this repository keeps pointing at, between a commitment written down and a control
+that runs, is only closed one principle at a time. Here is the first one:
+
+**[ai-call-consent-gate](https://github.com/matthewferrill/ai-call-consent-gate)** is a
+fail-closed state machine that blocks recording, transcription, AI streaming, and data
+collection on an inbound call until the caller has heard a notice and affirmatively
+consented. Consent is revocable mid-call. Silence, invalid input, and timeout never count as
+agreement. The audit trail holds evidence, not audio.
+
+That takes the consent principle out of a runbook and makes it something a misconfigured
+adapter cannot walk past. It is a small piece of a large document, and it is the difference
+between a promise and a control.
+
+The honest arithmetic: one down, twenty-eight to go, and some of them may not be
+enforceable in code at all.
 
 ---
 
